@@ -1,1 +1,0 @@
-The pandas-mlir project aims to connect the pandas and MLIR ecosystems with the aim of optimizing data analytics workloads. 
