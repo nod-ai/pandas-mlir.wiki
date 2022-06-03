@@ -3,3 +3,5 @@
 [Arc -  An MLIR Dialect for Data Analytics](https://plds.github.io/slides/Arc-An-MLIR-Dialect.pdf)
 
 [Query Processing on Tensor Computation Runtimes](https://arxiv.org/pdf/2203.01877.pdf)
+
+[TCUDB: Accelerating Database with Tensor Processors](https://arxiv.org/pdf/2112.07552.pdf)
